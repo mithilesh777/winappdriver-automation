@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Default Suite" parallel="false">
+    <test name="Default Test">
+        <classes>
+            <class name="com.tz.project.tests.LoginToDriveTest"/>
+<!--            <class name="com.tz.project.tests.DocumentsTabTest"/>-->
+        </classes>
+    </test>
+</suite>
